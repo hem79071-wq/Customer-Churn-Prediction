@@ -138,9 +138,9 @@ Run the notebook to explore the analysis and model.
 
 B.Tech – Artificial Intelligence and Data Science
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: https://github.com/hem79071-wq/
 
-LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/
+LinkedIn: https:www.linkedin.com/in/pooja-sri-429187353
 
 ---
 
