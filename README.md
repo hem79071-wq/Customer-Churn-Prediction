@@ -93,7 +93,7 @@ Customer-Churn-Prediction/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Customer-Churn-Prediction.git
+git clone https://github.com/hem79071-wq/Customer-Churn-Prediction.git
 ```
 
 Navigate to the project folder:
